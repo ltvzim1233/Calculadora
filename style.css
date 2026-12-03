@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: aliceblue;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    background-color: gainsboro;
+    border-style: solid;
+    width: 260px;
+    padding: 15px;
+    border-radius: 15px;
+    border-width: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+    flex-direction: column;
+}
+#display{
+    width: 100%;
+    padding: 5px;
+    border-style: solid;
+    height: 70px;
+    border-width: 1px;
+    border-radius: 10px;
+    text-align: right;
+    display: flex;
+    align-items: end;
+    justify-content: right;
+    background-color: rgba(121, 189, 132, 0.425);
+
+}
+
+.teclado{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrap{
+    display:flex ;
+    column-gap: 10px;
+    border-radius: 5px;
+
+}
+.key{
+    width: 50px;
+    height: 30px;
+    box-shadow: 2px 2px 1px rgb(88, 88, 88);
+}
+
+.num_key{
+    background-color: gray;
+    color: white;
+}
+
+.op_key{
+    background-color: rgb(204, 204, 204);
+    color: rgba(255, 68, 0, 0.87);
+}
+
+.clear{
+
+}
